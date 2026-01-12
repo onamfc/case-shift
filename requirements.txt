@@ -1,0 +1,2 @@
+# Runtime dependencies for caseshift
+click>=8.0.0

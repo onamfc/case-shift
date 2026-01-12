@@ -1,0 +1,17 @@
+# Development dependencies for caseshift
+# Install with: pip install -r requirements-dev.txt
+
+# Include runtime dependencies
+-r requirements.txt
+
+# Testing
+pytest>=7.0.0
+pytest-cov>=4.0.0
+
+# Code quality
+black>=23.0.0
+mypy>=1.0.0
+flake8>=6.0.0
+
+# Optional: Additional tools
+isort>=5.12.0
